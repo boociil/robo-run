@@ -6,3 +6,7 @@ out
 next-env.d.ts
 .DS_Store
 .env*.local
+
+AGENTS.md
+Agents.md
+CLAUDE.md
